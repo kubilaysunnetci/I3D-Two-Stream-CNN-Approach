@@ -56,7 +56,7 @@ i3d = inflated3dVideoClassifier(baseNetwork,string(classes),...
     "InputSize",inputSize,...
     "InputNormalizationStatistics",stats);
 
-i3d.ModelName = "Inflated-3D Activity Recognizer Using Video and Optical Flow";
+i3d.ModelName = "Inflated-3D XXX Recognizer Using Video and Optical Flow";
 dsTrain = transform(dsTrain, @augmentVideo);
 
 preprocessInfo.Statistics = i3d.InputNormalizationStatistics;
